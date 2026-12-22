@@ -1,0 +1,14 @@
+# Fichiers générés par Java et BlueJ
+*.class
+*.ctxt
+*.jar
+
+# Documentation générée (javadoc)
+doc/
+progdoc/
+userdoc/
+
+# Documents de cours et notes personnelles
+*.pdf
+README.TXT
+prive/

@@ -1,0 +1,4 @@
+go north
+go up
+go east
+go north

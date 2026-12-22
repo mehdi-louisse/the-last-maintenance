@@ -1,0 +1,4 @@
+look
+go north
+items
+back

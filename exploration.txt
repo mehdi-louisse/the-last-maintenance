@@ -1,0 +1,19 @@
+go north
+go east
+back
+go south
+back
+go west
+back
+go up
+go north
+back
+go west
+go north
+go east
+go down
+back
+go east
+go up
+go east
+go north
