@@ -16,8 +16,11 @@ Jeu d'aventure textuel en Java : l'IA MODOS a coupé l'oxygène du complexe, et 
 
 ## Compilation et lancement
 
+Design par Claude AI
+
 JDK 8+ (testé sous Java 21) :
 
 ```bash
 javac -encoding UTF-8 *.java
 java Game
+
