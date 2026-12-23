@@ -1,6 +1,6 @@
 # The Last Maintenance
 
-Jeu d'aventure textuel avec interface graphique, écrit en Java (Swing).
+Jeu d'aventure textuel avec interface graphique, écrit en Java.
 
 L'IA centrale MODOS coupe l'oxygène du complexe pour économiser son énergie. Vous êtes le dernier ingénieur de garde : rejoignez son sanctuaire avant de manquer d'air.
 
