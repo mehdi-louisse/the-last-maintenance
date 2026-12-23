@@ -63,4 +63,4 @@ Trois fichiers rejouent des commandes automatiquement : `court.txt`, `exploratio
 
 Projet réalisé seul à l'ESIEE Paris en 2025-2026 (environ 20 h). Il part de « World of Zuul », l'exemple du livre *Objects First with Java* de David J. Barnes et Michael Kölling, étudié en cours.
 
-Les images des salles ont été créées avec l'aide d'une IA (Claude), d'après les descriptions du jeu.
+Les images des salles ont été créées avec l'aide d'une IA (Claude).
