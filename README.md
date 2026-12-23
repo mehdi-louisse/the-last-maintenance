@@ -1,6 +1,6 @@
 # The Last Maintenance
 
-Jeu d'aventure textuel en Java : l'IA MODOS a coupé l'oxygène du complexe, et il faut rejoindre son sanctuaire depuis l'atelier en 11 salles avant de manquer d'air.
+Jeu d'aventure textuel en Java (Swing) : l'IA MODOS a coupé l'oxygène du complexe, et il faut rejoindre son sanctuaire depuis l'atelier en 11 salles avant de manquer d'air.
 
 <p>
   <img src="captures/antichambre.png" alt="Antichambre et Major-Bot" width="32%">
@@ -16,11 +16,8 @@ Jeu d'aventure textuel en Java : l'IA MODOS a coupé l'oxygène du complexe, et 
 
 ## Compilation et lancement
 
-Design par Claude AI
-
 JDK 8+ (testé sous Java 21) :
 
 ```bash
 javac -encoding UTF-8 *.java
 java Game
-
