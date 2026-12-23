@@ -21,3 +21,24 @@ JDK 8+ (testé sous Java 21) :
 ```bash
 javac -encoding UTF-8 *.java
 java Game
+
+```
+
+Sous BlueJ : clic droit sur `Game` -> `new Game()`.
+
+## Classes principales
+
+* `Game` / `GameEngine` : lancement et boucle de commandes
+* `UserInterface` : fenêtre Swing (visuel, log, champ texte, aide)
+* `Parser`, `CommandWords`, `Command` : analyse des entrées
+* `Player` : salle courante, oxygène, inventaire, historique (`Stack`)
+* `Room` : sorties (`HashMap`), image, objets
+* `Item`, `ItemList` : objets et poids
+
+## Scénarios de test
+
+Fichiers de commandes rejouables en jeu via `test <fichier>` : `court.txt`, `exploration.txt` (parcourt les 11 salles et vérifie que la trappe ne se remonte pas) et `gagne.txt`.
+
+## Contexte
+
+Projet perso / TP à l'ESIEE Paris (2025-2026, ~20 h), basé sur *World of Zuul* (*Objects First with Java*). Design du README fait avec Claude ; visuels des salles générés avec Claude.
